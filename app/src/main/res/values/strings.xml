@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SAVTE Field</string>
+    <string name="background_use">Listens to a gateway on a private network that has no push service, so new sightings can alert the officer.</string>
+</resources>

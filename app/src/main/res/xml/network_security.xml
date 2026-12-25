@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The gateway sits on a closed network at an address known only at sign-in, usually without a certificate,
+     so plain HTTP is allowed. With TLS on the gateway, set cleartextTrafficPermitted to false. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

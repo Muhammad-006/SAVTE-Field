@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A road seen from a camera, with the amber stretch where the vehicle can be. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#34505D" android:pathData="M47,30h14l17,48h-48z" />
+    <path android:fillColor="#FFB238" android:pathData="M42.75,42h22.5l6.02,17h-34.54z" />
+    <path android:fillColor="#0D1A20" android:pathData="M53,33h2l0.4,7h-2.8zM52.4,46h3.2l0.5,9h-4.2zM51.6,63h4.8l0.8,12h-6.4z" />
+    <path android:strokeColor="#7CD0E0" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M28,36v-6a4,4 0 0 1 4,-4h6M80,36v-6a4,4 0 0 0 -4,-4h-6M28,72v6a4,4 0 0 0 4,4h6M80,72v6a4,4 0 0 1 -4,4h-6" />
+</vector>

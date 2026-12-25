@@ -1,0 +1,12 @@
+.gradle/
+build/
+.idea/
+.kotlin/
+local.properties
+*.apk
+gateway/var/
+__pycache__/
+.pytest_cache/
+.venv/
+
+gateway/var-old-*/
